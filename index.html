@@ -3,111 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>uuzz — backend engineer & app builder</title>
-  <meta name="description" content="Backend engineer with 10 years of experience building event-driven systems, and an indie builder of apps and iOS apps.">
+  <title>uuzz — apps I'm building</title>
+  <meta name="description" content="Apps and iOS apps built by uuzz, a backend engineer with 10 years of experience in event-driven systems.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="#top">uuzz</a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#apps">Apps</a>
-      <a href="#ios">iOS</a>
-      <a href="#stack">Stack</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <div class="window">
+    <div class="titlebar" aria-hidden="true">uuzz@home: ~</div>
 
-  <main id="top">
-    <section class="hero">
-      <p class="eyebrow">Backend engineer · Product builder</p>
-      <h1>I build event-driven systems and the products that run on them.</h1>
-      <p class="lead">Ten years of backend engineering in Go and Node.js. Now building my own apps, including a few for iOS.</p>
-      <div class="cta">
-        <a class="btn primary" href="#apps">See what I'm building</a>
-        <a class="btn" href="#contact">Get in touch</a>
-      </div>
-    </section>
+    <div class="screen">
+      <nav class="menu" aria-label="Main">
+        <a href="index.html" aria-current="page">home</a>
+        <a href="#apps">apps</a>
+        <a href="about.html">about</a>
+      </nav>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>I've spent a decade as a backend developer, designing and running services that move a lot of data reliably. I'm most interested in event-driven design, product development and algorithms: the places where a clean model of the problem makes everything downstream simpler.</p>
-      <p>Outside of work I build my own products. This site collects them.</p>
-    </section>
+      <main id="top">
+        <section class="block intro">
+          <p class="cmd"><span class="prompt">uuzz@home:~$</span> whoami</p>
+          <h1>uuzz</h1>
+          <p class="out">Backend engineer by day, app builder the rest of the time. Here's what I'm making. <a href="about.html">More about me →</a></p>
+        </section>
 
-    <section id="apps">
-      <h2>Apps</h2>
-      <p class="section-note">Web and backend projects I'm making.</p>
-      <div class="grid">
-        <article class="card">
-          <span class="tag">Coming soon</span>
-          <h3>Project name</h3>
-          <p>A short description of what it does and who it's for.</p>
-          <p class="meta">Go · Kafka · PostgreSQL</p>
-        </article>
-        <article class="card">
-          <span class="tag">Coming soon</span>
-          <h3>Project name</h3>
-          <p>A short description of what it does and who it's for.</p>
-          <p class="meta">Node.js · Docker</p>
-        </article>
-      </div>
-    </section>
+        <section class="block" id="apps">
+          <p class="cmd"><span class="prompt">uuzz@home:~$</span> ls -l apps/</p>
+          <div class="projects">
+            <article class="project">
+              <header>
+                <h2>project-name</h2>
+                <span class="status">coming soon</span>
+              </header>
+              <p class="desc">A short description of what it does and who it's for.</p>
+              <p class="meta">web · go · kafka · postgresql</p>
+              <!-- Add a link when it's live: <a class="open" href="https://...">open →</a> -->
+            </article>
+            <article class="project">
+              <header>
+                <h2>project-name</h2>
+                <span class="status">coming soon</span>
+              </header>
+              <p class="desc">A short description of what it does and who it's for.</p>
+              <p class="meta">web · node.js · docker</p>
+            </article>
+            <article class="project">
+              <header>
+                <h2>app-name</h2>
+                <span class="status">in development</span>
+              </header>
+              <p class="desc">A short description of what the app does.</p>
+              <p class="meta">ios · swift · swiftui</p>
+              <!-- Add an App Store link when it's live: <a class="open" href="https://apps.apple.com/...">app store →</a> -->
+            </article>
+            <article class="project">
+              <header>
+                <h2>app-name</h2>
+                <span class="status">in development</span>
+              </header>
+              <p class="desc">A short description of what the app does.</p>
+              <p class="meta">ios · swift · swiftui</p>
+            </article>
+          </div>
+        </section>
 
-    <section id="ios">
-      <h2>iOS apps</h2>
-      <p class="section-note">Apps I'm building for iPhone and iPad.</p>
-      <div class="grid">
-        <article class="card">
-          <span class="tag">In development</span>
-          <h3>App name</h3>
-          <p>A short description of what the app does.</p>
-          <p class="meta">Swift · SwiftUI</p>
-        </article>
-        <article class="card">
-          <span class="tag">In development</span>
-          <h3>App name</h3>
-          <p>A short description of what the app does.</p>
-          <p class="meta">Swift · SwiftUI</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="stack">
-      <h2>Stack</h2>
-      <div class="stack">
-        <div>
-          <h3>Languages</h3>
-          <ul class="chips"><li>Go</li><li>Node.js</li></ul>
-        </div>
-        <div>
-          <h3>Messaging &amp; data</h3>
-          <ul class="chips"><li>Kafka</li><li>Event-driven design</li><li>SQL &amp; NoSQL databases</li></ul>
-        </div>
-        <div>
-          <h3>Infrastructure</h3>
-          <ul class="chips"><li>Kubernetes</li><li>Docker</li><li>Terraform</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Want to talk about a project or a role? Reach out.</p>
-      <ul class="links">
-        <li><a href="https://github.com/uuzzhq">GitHub</a></li>
-        <!-- Add your own links, for example: -->
-        <!-- <li><a href="mailto:you@example.com">Email</a></li> -->
-        <!-- <li><a href="https://www.linkedin.com/in/your-profile">LinkedIn</a></li> -->
-      </ul>
-    </section>
-  </main>
-
-  <footer>
-    <p>© <span id="year"></span> uuzz</p>
-  </footer>
-
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+        <p class="cmd end"><span class="prompt">uuzz@home:~$</span> <span class="cursor" aria-hidden="true"></span></p>
+      </main>
+    </div>
+  </div>
 </body>
 </html>
