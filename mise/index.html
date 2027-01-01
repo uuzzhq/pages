@@ -1,17 +1,38 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mise: your recipes, meal plan and shopping list</title>
-<meta name="description" content="Mise is a free recipe app: save recipes, plan the week's meals and turn them into a shopping list, all offline on your phone.">
-<style>:root{color-scheme:light dark;--bg:#fff;--fg:#1c1b1a;--muted:#6b6560;--accent:#c2410c}@media(prefers-color-scheme:dark){:root{--bg:#161412;--fg:#f2eeea;--muted:#a39b94;--accent:#fb923c}}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}main{max-width:40rem;margin:0 auto;padding:2rem 1rem 4rem}h1{font-size:2rem;margin:0 0 .25rem}h2{font-size:1.2rem;margin-top:2rem}a{color:var(--accent)}.muted{color:var(--muted)}</style></head><body><main>
+<meta name="description" content="Mise is a free iPhone app that keeps your recipes, a weekly meal plan and one shopping list in one place. It can read a recipe from a link, using the page's own data or Apple's on-device AI.">
+<style>:root{color-scheme:light dark;--bg:#fff;--fg:#1c1b1a;--muted:#6b6560;--accent:#c2410c}@media(prefers-color-scheme:dark){:root{--bg:#161412;--fg:#f2eeea;--muted:#a39b94;--accent:#fb923c}}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}main{max-width:40rem;margin:0 auto;padding:2rem 1rem 4rem}h1{font-size:2rem;margin:0 0 .25rem}h2{font-size:1.2rem;margin-top:2rem}a{color:var(--accent)}.muted{color:var(--muted)}ul{padding-left:1.25rem}li{margin:.35rem 0}</style></head><body><main>
+<p><a href="/">&larr; uuzz.dev</a></p>
 <h1>Mise</h1>
 <p class="muted">Your recipes, meal plan and shopping list in one place.</p>
-<p>Mise is a free recipe app. Save the recipes you cook, add photos, plan what to make over the next few days, and turn the plan into a shopping list with quantities already combined. Everything is stored on your phone and works without a connection.</p>
+<p>Mise is a free iPhone app. Save the recipes you cook, plan what to make over the next week, and turn the plan into one shopping list with the amounts already added up.</p>
+<p class="muted">Coming soon to the App Store.</p>
+
+<h2>Why I built it</h2>
+<p>I built Mise first for myself. When I go grocery shopping, I want the recipes I plan to cook, and the things I need to buy for them, in one place, not spread across websites, screenshots and notes. I want to pick a few meals, see a single list, and tick things off in the store.</p>
+<p>The second reason is curiosity. Recent iPhones can run a language model on the device itself, with no server and no account. I wanted to see what that is good for in an everyday app. Getting a recipe out of a web page is a useful test, because every site lays its pages out differently and typing a recipe in by hand is tedious.</p>
+
 <h2>What it does</h2>
 <ul>
-<li>Write down recipes with ingredients, steps, photos and tags</li>
-<li>Plan meals for the week and send them to a shopping list</li>
-<li>Share a recipe or a shopping list as text, and import ones sent to you</li>
+<li><strong>Recipes.</strong> Keep ingredients, steps, photos, tags and notes. Mark favourites, search by title or ingredient, and change the number of servings to scale the amounts.</li>
+<li><strong>Add a recipe from a link.</strong> Paste the address of a recipe page, or share it to Mise from Safari, and Mise reads the recipe for you. You see a preview, and can fix anything afterwards.</li>
+<li><strong>Meal plan.</strong> Choose what you will cook over the next seven days and set the servings for each meal.</li>
+<li><strong>One shopping list.</strong> Add ingredients from recipes or from your plan, and Mise combines the amounts, so two recipes that need onions become one line. Tick items off as you shop, or add your own.</li>
+<li><strong>Sharing.</strong> Send a recipe as readable text, or as a code another Mise can import, and send your shopping list to someone so they can pick things up for you.</li>
 </ul>
+
+<h2>Trying out on-device AI</h2>
+<p>Many recipe pages include their recipe in a form software can read directly, and Mise uses that first because it is fast and exact. When a page has no such data, Mise can hand the page text to Apple&rsquo;s on-device model on iPhones that have Apple Intelligence, and ask it for the title, ingredients and steps.</p>
+<p>It all happens on your phone, so no recipe page goes through a server of mine. It also has limits I have been learning about: the model is small, a page can take ten to twenty seconds, and it sometimes misses details like cooking times, which is why you can edit everything afterwards. Some websites also block apps or ask visitors to prove they are human, and Mise cannot read those.</p>
+
+<h2>Good to know</h2>
+<ul>
+<li>iPhone only. Reading pages with the on-device model needs iOS 26 or later with Apple Intelligence turned on; the rest of the app works without it.</li>
+<li>Your recipes, photos, plans and lists are stored on your phone. There is no account. Importing a recipe from a link and showing ads need an internet connection.</li>
+<li>Mise is free and shows banner ads.</li>
+</ul>
+
 <h2>Support and privacy</h2>
 <p>Questions or problems: <a href="mailto:utilspace25@gmail.com">utilspace25@gmail.com</a></p>
 <p><a href="/mise/privacy/">Privacy policy</a></p>
